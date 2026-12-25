@@ -10,7 +10,7 @@
 **Gremio:** Universidad Tecnológica de Panamá &nbsp;·&nbsp; **Región:** Panamá 🇵🇦
 
 <!-- LEVEL:START -->
-**LV 14** &nbsp;·&nbsp; 14 misiones públicas &nbsp;·&nbsp; Aventurero desde 2024
+**LV 16** &nbsp;·&nbsp; 16 misiones públicas &nbsp;·&nbsp; Aventurero desde 2024
 <!-- LEVEL:END -->
 
 <a href="https://www.linkedin.com/in/jorge-izarra"><img src="https://img.shields.io/badge/LinkedIn-jorge--izarra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -28,12 +28,12 @@ Construyo backends y agentes de IA. No me lo sé todo de memoria: trabajo **junt
 
 <!-- STATS:START -->
 ```text
-JavaScript  ▰▰▰▰▰▰▰▰▰▰  EXP · 8 proyectos
-CSS         ▰▰▰▰▰▱▱▱▱▱  EXP · 4 proyectos
-HTML        ▰▰▰▰▰▱▱▱▱▱  EXP · 4 proyectos
-TypeScript  ▰▰▰▰▱▱▱▱▱▱  EXP · 3 proyectos
+JavaScript  ▰▰▰▰▰▰▰▰▰▰  EXP · 9 proyectos
+TypeScript  ▰▰▰▰▰▰▱▱▱▱  EXP · 5 proyectos
+CSS         ▰▰▰▰▱▱▱▱▱▱  EXP · 4 proyectos
+HTML        ▰▰▰▰▱▱▱▱▱▱  EXP · 4 proyectos
+C#          ▰▰▱▱▱▱▱▱▱▱  EXP · 2 proyectos
 Python      ▰▱▱▱▱▱▱▱▱▱  EXP · 1 proyecto
-EJS         ▰▱▱▱▱▱▱▱▱▱  EXP · 1 proyecto
 ```
 <!-- STATS:END -->
 
@@ -65,11 +65,11 @@ EJS         ▰▱▱▱▱▱▱▱▱▱  EXP · 1 proyecto
 ## 📅 Bitácora de partidas
 
 <!-- QUESTS:START -->
-- 💾 **[cotizador-decoratti](https://github.com/JorgeIzarra/cotizador-decoratti)**: Cotizador inteligente para DECORATTI (persianas, cortinas, toldos): la IA interpreta el pedido, el código calcula, la dueña aprueba. Proyecto final Tópicos Especiales II (UTP). · `TypeScript` <sub>(18 dic 2026)</sub><br><sub>💾 Última partida guardada</sub>
+- 💾 **[controlalo](https://github.com/JorgeIzarra/controlalo)**: ¿Cuánto me queda por gastar este mes? Compras del banco leídas de Gmail, en Android, web y Claude (MCP). · `C#` <sub>(25 dic 2026)</sub><br><sub>💾 Última partida guardada</sub>
+- 🗡️ **[racha-70](https://github.com/JorgeIzarra/racha-70)**: 🎄 Simulador de combates Pokémon (1.ª a 4.ª generación) con modo Racha. Proyecto de Navidad de 2026. · `TypeScript` <sub>(25 dic 2026)</sub>
+- 🗡️ **[cotizador-decoratti](https://github.com/JorgeIzarra/cotizador-decoratti)**: Cotizador inteligente para DECORATTI (persianas, cortinas, toldos): la IA interpreta el pedido, el código calcula, la dueña aprueba. Proyecto final Tópicos Especiales II (UTP). · `TypeScript` <sub>(18 dic 2026)</sub>
 - 🗡️ **[party-de-agentes](https://github.com/JorgeIzarra/party-de-agentes)**: Una party de agentes de IA local (Ollama) resuelve misiones de código servidas por MCP y lo demuestra con pruebas reales. · `Python` <sub>(18 dic 2026)</sub>
 - 🗡️ **[dds-sujeto-obligado](https://github.com/JorgeIzarra/dds-sujeto-obligado)**: Sistema web de Debida Diligencia Simplificada para Sujetos Obligados No Financieros, conforme a la Ley 23 de 2015 de Panamá. Node.js + TypeScript + Express + PostgreSQL, con métricas de calidad (SonarQube) y desarrollo guiado por especificaciones. · `TypeScript` <sub>(13 jul 2026)</sub>
-- 🗡️ **[Pocket-Battles](https://github.com/JorgeIzarra/Pocket-Battles)**: Sin descripción todavía. · `TypeScript` <sub>(25 may 2026)</sub>
-- 🗡️ **[octopath-traveler-database](https://github.com/JorgeIzarra/octopath-traveler-database)**: Gaming web application for Octopath Traveler character database · `JavaScript` <sub>(28 nov 2025)</sub>
 <!-- QUESTS:END -->
 
 ## 🐍 Logros

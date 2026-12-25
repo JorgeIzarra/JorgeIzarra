@@ -10,7 +10,7 @@
 **Guild:** Technological University of Panama &nbsp;·&nbsp; **Region:** Panama 🇵🇦
 
 <!-- LEVEL:START -->
-**LV 14** &nbsp;·&nbsp; 14 public quests &nbsp;·&nbsp; Adventurer since 2024
+**LV 16** &nbsp;·&nbsp; 16 public quests &nbsp;·&nbsp; Adventurer since 2024
 <!-- LEVEL:END -->
 
 <a href="https://www.linkedin.com/in/jorge-izarra"><img src="https://img.shields.io/badge/LinkedIn-jorge--izarra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -28,12 +28,12 @@ I build backends and AI agents. I don't know everything by heart: I work **along
 
 <!-- STATS:START -->
 ```text
-JavaScript  ▰▰▰▰▰▰▰▰▰▰  EXP · 8 projects
-CSS         ▰▰▰▰▰▱▱▱▱▱  EXP · 4 projects
-HTML        ▰▰▰▰▰▱▱▱▱▱  EXP · 4 projects
-TypeScript  ▰▰▰▰▱▱▱▱▱▱  EXP · 3 projects
+JavaScript  ▰▰▰▰▰▰▰▰▰▰  EXP · 9 projects
+TypeScript  ▰▰▰▰▰▰▱▱▱▱  EXP · 5 projects
+CSS         ▰▰▰▰▱▱▱▱▱▱  EXP · 4 projects
+HTML        ▰▰▰▰▱▱▱▱▱▱  EXP · 4 projects
+C#          ▰▰▱▱▱▱▱▱▱▱  EXP · 2 projects
 Python      ▰▱▱▱▱▱▱▱▱▱  EXP · 1 project
-EJS         ▰▱▱▱▱▱▱▱▱▱  EXP · 1 project
 ```
 <!-- STATS:END -->
 
@@ -65,11 +65,11 @@ EJS         ▰▱▱▱▱▱▱▱▱▱  EXP · 1 project
 ## 📅 Adventure log
 
 <!-- QUESTS:START -->
-- 💾 **[cotizador-decoratti](https://github.com/JorgeIzarra/cotizador-decoratti)**: Smart quote builder for DECORATTI (blinds, curtains, awnings): AI interprets the request, code does the math, the owner approves. Final project for Special Topics II (UTP). · `TypeScript` <sub>(Dec 18, 2026)</sub><br><sub>💾 Last save point</sub>
+- 💾 **[controlalo](https://github.com/JorgeIzarra/controlalo)**: ¿Cuánto me queda por gastar este mes? Compras del banco leídas de Gmail, en Android, web y Claude (MCP). · `C#` <sub>(Dec 25, 2026)</sub><br><sub>💾 Last save point</sub>
+- 🗡️ **[racha-70](https://github.com/JorgeIzarra/racha-70)**: 🎄 Simulador de combates Pokémon (1.ª a 4.ª generación) con modo Racha. Proyecto de Navidad de 2026. · `TypeScript` <sub>(Dec 25, 2026)</sub>
+- 🗡️ **[cotizador-decoratti](https://github.com/JorgeIzarra/cotizador-decoratti)**: Smart quote builder for DECORATTI (blinds, curtains, awnings): AI interprets the request, code does the math, the owner approves. Final project for Special Topics II (UTP). · `TypeScript` <sub>(Dec 18, 2026)</sub>
 - 🗡️ **[party-de-agentes](https://github.com/JorgeIzarra/party-de-agentes)**: A party of local AI agents (Ollama) takes on coding quests served over MCP and proves the result with real tests. · `Python` <sub>(Dec 18, 2026)</sub>
 - 🗡️ **[dds-sujeto-obligado](https://github.com/JorgeIzarra/dds-sujeto-obligado)**: Simplified due diligence web system for non-financial regulated entities, under Panama's Law 23 of 2015. Node.js + TypeScript + Express + PostgreSQL, with quality metrics (SonarQube) and spec-driven development. · `TypeScript` <sub>(Jul 13, 2026)</sub>
-- 🗡️ **[Pocket-Battles](https://github.com/JorgeIzarra/Pocket-Battles)**: No description yet. · `TypeScript` <sub>(May 25, 2026)</sub>
-- 🗡️ **[octopath-traveler-database](https://github.com/JorgeIzarra/octopath-traveler-database)**: Gaming web application for Octopath Traveler character database · `JavaScript` <sub>(Nov 28, 2025)</sub>
 <!-- QUESTS:END -->
 
 ## 🐍 Achievements
