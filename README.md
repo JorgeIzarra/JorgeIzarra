@@ -28,8 +28,8 @@ I build backends and AI agents. I don't know everything by heart: I work **along
 
 <!-- STATS:START -->
 ```text
-JavaScript  ▰▰▰▰▰▰▰▰▰▰  EXP · 9 projects
-TypeScript  ▰▰▰▰▰▰▱▱▱▱  EXP · 5 projects
+JavaScript  ▰▰▰▰▰▰▰▰▰▰  EXP · 10 projects
+TypeScript  ▰▰▰▰▰▱▱▱▱▱  EXP · 5 projects
 CSS         ▰▰▰▰▱▱▱▱▱▱  EXP · 4 projects
 HTML        ▰▰▰▰▱▱▱▱▱▱  EXP · 4 projects
 C#          ▰▰▱▱▱▱▱▱▱▱  EXP · 2 projects
@@ -65,9 +65,9 @@ Python      ▰▱▱▱▱▱▱▱▱▱  EXP · 1 project
 ## 📅 Adventure log
 
 <!-- QUESTS:START -->
-- 💾 **[controlalo](https://github.com/JorgeIzarra/controlalo)**: ¿Cuánto me queda por gastar este mes? Compras del banco leídas de Gmail, en Android, web y Claude (MCP). · `C#` <sub>(Dec 25, 2026)</sub><br><sub>💾 Last save point</sub>
-- 🗡️ **[racha-70](https://github.com/JorgeIzarra/racha-70)**: 🎄 Simulador de combates Pokémon (1.ª a 4.ª generación) con modo Racha. Proyecto de Navidad de 2026. · `TypeScript` <sub>(Dec 25, 2026)</sub>
-- 🗡️ **[cotizador-decoratti](https://github.com/JorgeIzarra/cotizador-decoratti)**: Smart quote builder for DECORATTI (blinds, curtains, awnings): AI interprets the request, code does the math, the owner approves. Final project for Special Topics II (UTP). · `TypeScript` <sub>(Dec 18, 2026)</sub>
+- 💾 **[cotizador-decoratti](https://github.com/JorgeIzarra/cotizador-decoratti)**: Smart quote builder for DECORATTI (blinds, curtains, awnings): AI interprets the request, code does the math, the owner approves. Final project for Special Topics II (UTP). · `TypeScript` <sub>(Dec 31, 2026)</sub><br><sub>💾 Last save point</sub>
+- 🗡️ **[racha-70](https://github.com/JorgeIzarra/racha-70)**: 🎄 Simulador de combates Pokémon (1.ª a 4.ª generación) con modo Racha. Proyecto de Navidad de 2026. · `TypeScript` <sub>(Dec 31, 2026)</sub>
+- 🗡️ **[controlalo](https://github.com/JorgeIzarra/controlalo)**: ¿Cuánto me queda por gastar este mes? Compras del banco leídas de Gmail, en Android, web y Claude (MCP). · `C#` <sub>(Dec 25, 2026)</sub>
 - 🗡️ **[party-de-agentes](https://github.com/JorgeIzarra/party-de-agentes)**: A party of local AI agents (Ollama) takes on coding quests served over MCP and proves the result with real tests. · `Python` <sub>(Dec 18, 2026)</sub>
 - 🗡️ **[dds-sujeto-obligado](https://github.com/JorgeIzarra/dds-sujeto-obligado)**: Simplified due diligence web system for non-financial regulated entities, under Panama's Law 23 of 2015. Node.js + TypeScript + Express + PostgreSQL, with quality metrics (SonarQube) and spec-driven development. · `TypeScript` <sub>(Jul 13, 2026)</sub>
 <!-- QUESTS:END -->
