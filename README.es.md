@@ -66,7 +66,7 @@ Python      ▰▱▱▱▱▱▱▱▱▱  EXP · 1 proyecto
 
 <!-- QUESTS:START -->
 - 💾 **[cotizador-decoratti](https://github.com/JorgeIzarra/cotizador-decoratti)**: Cotizador inteligente para DECORATTI (persianas, cortinas, toldos): la IA interpreta el pedido, el código calcula, la dueña aprueba. · `TypeScript` <sub>(31 dic 2026)</sub><br><sub>💾 Última partida guardada</sub>
-- 🗡️ **[racha-70](https://github.com/JorgeIzarra/racha-70)**: 🎄 Simulador de combates Pokémon (1.ª a 4.ª generación) con modo Racha. Proyecto de Navidad de 2026. · `TypeScript` <sub>(31 dic 2026)</sub>
+- 🗡️ **[racha-70](https://github.com/JorgeIzarra/racha-70)**: 🎄 Simulador de combates Pokémon (1.ª a 5.ª generación) con modo Racha. Proyecto de Navidad de 2026. · `TypeScript` <sub>(31 dic 2026)</sub>
 - 🗡️ **[controlalo](https://github.com/JorgeIzarra/controlalo)**: ¿Cuánto me queda por gastar este mes? Compras del banco leídas de Gmail, en Android, web y Claude (MCP). · `C#` <sub>(25 dic 2026)</sub>
 - 🗡️ **[party-de-agentes](https://github.com/JorgeIzarra/party-de-agentes)**: Una party de agentes de IA local (Ollama) resuelve misiones de código servidas por MCP y lo demuestra con pruebas reales. · `Python` <sub>(18 dic 2026)</sub>
 - 🗡️ **[dds-sujeto-obligado](https://github.com/JorgeIzarra/dds-sujeto-obligado)**: Sistema web de Debida Diligencia Simplificada para Sujetos Obligados No Financieros, conforme a la Ley 23 de 2015 de Panamá. Node.js + TypeScript + Express + PostgreSQL, con métricas de calidad (SonarQube) y desarrollo guiado por especificaciones. · `TypeScript` <sub>(13 jul 2026)</sub>
